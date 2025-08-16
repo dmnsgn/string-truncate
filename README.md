@@ -69,7 +69,78 @@ console.log(truncate("0123456789", 2, { separator: "..." }));
 
 <!-- api-start -->
 
-Auto-generated API content.
+## Constants
+
+<dl>
+<dt><a href="#DEFAULT_SEPARATOR">DEFAULT_SEPARATOR</a> : <code>string</code></dt>
+<dd><p>Default separator used for truncation (&quot;…&quot; - horizontal ellipsis)</p>
+</dd>
+</dl>
+
+## Functions
+
+<dl>
+<dt><a href="#truncate">truncate(string, [length], [options])</a> ⇒ <code>string</code></dt>
+<dd><p>Truncate a string with a custom separator in the middle (tru…ate), end (trunca…) or at any index (t…ncate).</p>
+</dd>
+<dt><a href="#truncateMiddle">truncateMiddle(string, [length], [options])</a> ⇒ <code>string</code></dt>
+<dd><p>Truncate a string with the separator approximately in the middle of the resulting string.</p>
+</dd>
+</dl>
+
+## Typedefs
+
+<dl>
+<dt><a href="#TruncateOptions">TruncateOptions</a> : <code>object</code></dt>
+<dd></dd>
+</dl>
+
+<a name="DEFAULT_SEPARATOR"></a>
+
+## DEFAULT_SEPARATOR : <code>string</code>
+
+Default separator used for truncation ("…" - horizontal ellipsis)
+
+**Kind**: global constant
+<a name="truncate"></a>
+
+## truncate(string, [length], [options]) ⇒ <code>string</code>
+
+Truncate a string with a custom separator in the middle (tru…ate), end (trunca…) or at any index (t…ncate).
+
+**Kind**: global function
+
+| Param     | Type                                             | Default         |
+| --------- | ------------------------------------------------ | --------------- |
+| string    | <code>string</code>                              |                 |
+| [length]  | <code>number</code>                              | <code>10</code> |
+| [options] | [<code>TruncateOptions</code>](#TruncateOptions) | <code>{}</code> |
+
+<a name="truncateMiddle"></a>
+
+## truncateMiddle(string, [length], [options]) ⇒ <code>string</code>
+
+Truncate a string with the separator approximately in the middle of the resulting string.
+
+**Kind**: global function
+
+| Param     | Type                                             | Default         |
+| --------- | ------------------------------------------------ | --------------- |
+| string    | <code>string</code>                              |                 |
+| [length]  | <code>number</code>                              | <code>10</code> |
+| [options] | [<code>TruncateOptions</code>](#TruncateOptions) | <code>{}</code> |
+
+<a name="TruncateOptions"></a>
+
+## TruncateOptions : <code>object</code>
+
+**Kind**: global typedef
+**Properties**
+
+| Name             | Type                | Default                                    |
+| ---------------- | ------------------- | ------------------------------------------ |
+| [separatorIndex] | <code>number</code> | <code>Infinity</code>                      |
+| [separator]      | <code>string</code> | <code>&quot;DEFAULT_SEPARATOR&quot;</code> |
 
 <!-- api-end -->
 
